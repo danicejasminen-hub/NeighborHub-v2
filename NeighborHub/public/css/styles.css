@@ -1,0 +1,16 @@
+/* NeighborHub custom CSS (only what Tailwind can't do) */
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+/* Fluid base size: bigger on laptop/desktop/tablet, comfortable on phones */
+html{font-size:16px;background:#2e1065}
+@media(min-width:768px){html{font-size:17px}}
+@media(min-width:1280px){html{font-size:18px}}
+@media(min-width:1700px){html{font-size:20px}}
+body{background:transparent;color:#1f2937;color-scheme:light;min-height:100vh}
+/* Blurred NeighborHub photo behind a dark purple tint */
+body::before{content:"";position:fixed;inset:-20px;z-index:-2;
+  background:url("https://images.unsplash.com/photo-1516156008625-3a9d6067fab5?auto=format&fit=crop&w=1800&q=60") center/cover no-repeat;
+  filter:blur(6px)}
+body::after{content:"";position:fixed;inset:0;z-index:-1;
+  background:linear-gradient(160deg,rgba(46,16,101,.88) 0%,rgba(59,7,100,.82) 55%,rgba(74,4,78,.88) 100%)}
+.fade{animation:f .2s ease}@keyframes f{from{opacity:0;transform:translateY(6px)}to{opacity:1}}
+.sb::-webkit-scrollbar{width:6px;height:6px}.sb::-webkit-scrollbar-thumb{background:#c4b5fd;border-radius:9px}

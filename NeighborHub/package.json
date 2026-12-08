@@ -1,0 +1,8 @@
+{
+  "name": "neighborhub",
+  "version": "2.0.0",
+  "private": true,
+  "scripts": { "start": "node --env-file-if-exists=.env server.js" },
+  "engines": { "node": ">=22.9" },
+  "dependencies": { "pg": "^8.13.0" }
+}
